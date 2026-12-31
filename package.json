@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build && node scripts/prepare-hostinger.mjs"
+    "build": "next build --webpack && node scripts/prepare-hostinger.mjs"
   },
   "dependencies": {
     "next": "^16.5.3",
