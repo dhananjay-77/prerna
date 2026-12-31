@@ -1,0 +1,10 @@
+/* Image slots are filled from existing organisation assets or remain labelled blanks. */
+.project-card { position: relative; overflow: hidden; }
+.project-card > img, .project-card > .image-placeholder { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.project-card > .image-placeholder { min-height: 0; border: 0; border-radius: 0; }
+.project-card::after { position: absolute; inset: 0; z-index: 0; background: linear-gradient(0deg, rgba(3,47,65,.88), rgba(3,74,85,.08)); content: ''; }
+.project-card > *:not(img):not(.image-placeholder) { position: relative; z-index: 1; }
+.gallery-fallback { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+.gallery-fallback figure { min-height: 220px; margin: 0; overflow: hidden; border-radius: 16px; background: #dceee7; }
+.gallery-fallback img { width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 800px) { .gallery-fallback { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

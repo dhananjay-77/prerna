@@ -1,0 +1,14 @@
+/* Prerna Foundation brand palette and shared visual tokens. */
+:root {
+  --ink: #063e5f;
+  --green: #0a8768;
+  --lime: #96c94b;
+  --blue: #147fc4;
+  --paper: #f6f8f3;
+  --muted: #4f6967;
+  --line: #d9e7df;
+}
+
+.brand { color: #08526c; }
+.site-header { border-bottom-color: #c9e1da; }
+.footer .brand { color: #fff; }
